@@ -1,0 +1,31 @@
+
+1. NOTICE PERIOD IN THE LEASE
+
+According to Article 6.1 of the lease, the tenant is required to give three months' notice before leaving the property.
+
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: yes
+- Reason(s): The rented property is located in Light City (Ursa Minor Beta), which is listed as a high-demand rental area in the appendix to the Housing Code.
+- Article(s) of the Housing Code: Article L-213, paragraph 1, states: "the home is located in a high-demand rental area, as listed in the appendix to this title."
+
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: 8 December 2026
+- Estimated receipt by the landlord: in 2 days (10 December 2026)
+- Earliest possible departure: 10 January 2027 (one month after receipt).
+- Compatible with the move in 5 weeks: yes
+- Explanation: According to Article L-214, the notice period starts on the day the landlord receives the letter, not the day it is sent. Assuming delivery takes two days, the one-month reduced notice period ends on 10 January 2027. This is before the planned move in 5 weeks, on 12 January 2027. Therefore, the tenant can leave in time without paying extra rent, provided the notice is properly delivered and the reduced notice requirements are met.
+
+
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 | Requires the tenant to pay rent by direct debit. | Article L-220 (a) |
+| Article 4.2 | Imposes a 10% penalty for each week of late rent payment. | Article L-220 (b) |
+| Article 7.3 | Requires the tenant to take out insurance with an insurer chosen by the landlord. | Article L-220 (d) |
+| Article 7.5 | Forbids the tenant from keeping any pets, including pets that are not classified as dangerous. | Article L-220 (c) |

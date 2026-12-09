@@ -1,0 +1,105 @@
+EXERCISE 00 – TALKING TO AN AI
+
+PROMPT 1: EMAIL TO MY BOSS
+
+
+Tool used:
+ChatGPT
+
+Original prompt:
+write me an email for my boss
+
+Result:
+The request was too vague. The AI needed more information about the email's purpose, topic, and tone to provide a useful response.
+
+Improved prompt:
+Write a professional email to my manager Marek explaining that the AUBE light bulb product launch for our client Bazar Betelgeuse is progressing, and ask him to schedule a short meeting to discuss the remaining tasks before the launch in six weeks. Keep the tone polite and concise.
+
+Result:
+Subject: AUBE Product Launch – Progress Update
+
+Dear Marek,
+
+I wanted to share a brief update on the AUBE light bulb product launch for Bazar Betelgeuse. The project is progressing, and we are working towards the planned launch in six weeks.
+
+Could we schedule a short meeting to review the remaining tasks, discuss priorities, and ensure everything stays on track?
+
+Thank you for your time.
+
+Best regards,
+[Your Name]
+
+What made the difference:
+The improved prompt included the recipient's name, the project context, the purpose of the email, the deadline, and the desired tone. This helped the AI produce a more specific and useful response.
+
+
+
+
+
+
+
+----------------------------------------------------------------------------------------
+PROMPT 2: DINNER IDEA
+
+
+Tool used:
+ChatGPT
+
+Original prompt:
+dinner idea
+
+Result:
+The prompt was too vague. It did not specify the number of guests, the occasion, or any dietary restrictions.
+
+Improved prompt:
+Suggest a dinner idea for five people. One guest, Sam, has a severe life-threatening nut allergy. Recommend a meal that contains no nuts, and include precautions to avoid cross-contamination. Keep the recipe simple and practical.
+
+Result:
+Suggested Dinner: Baked Chicken with Rice and Roasted Vegetables.
+
+The meal includes baked chicken seasoned with lemon, garlic, and herbs, rice, roasted vegetables, and a fresh green salad.
+
+Allergy precautions:
+- Do not use nuts or nut-based ingredients.
+- Check ingredient labels for allergy warnings.
+- Use clean utensils, cookware, and preparation surfaces.
+- Avoid cross-contamination during preparation.
+- Confirm that all ingredients are safe for Sam before serving.
+
+What made the difference:
+The improved prompt specified the number of guests and the severe nut allergy. It also requested practical allergy precautions, making the response more specific and safety-conscious.
+
+
+
+
+
+--------------------------------------------------------------------------------------------------------------------------------------
+PROMPT 3: EXPLAIN PENSIONS
+
+
+Tool used:
+ChatGPT
+
+Original prompt:
+explain pensions
+
+Result:
+The prompt was too broad. It did not specify the audience, the level of detail, or which aspects of pensions needed explanation.
+
+Improved prompt:
+Explain what pensions are in simple language for someone who has no financial background. Describe why people need pensions, how pension contributions work, and how people receive pension payments after retirement. Use a simple real-life example and avoid complicated financial terms.
+
+Result:
+A pension is money that a person receives after retiring from work. It helps people cover their living expenses when they are no longer earning a regular salary.
+
+People need pensions to maintain financial stability during retirement.
+
+Employees and sometimes employers contribute money to a pension fund during working years. The money is saved and invested to provide income after retirement.
+
+When people reach retirement age and meet the required conditions, they can receive regular pension payments.
+
+Example:
+An employee contributes a small amount of their salary to a pension fund every month. Over many years, these contributions accumulate and help provide income after retirement.
+
+What made the difference:
+The improved prompt specified the audience, the desired level of detail, the topics to explain, and the use of a simple example. This made the explanation easier to understand.

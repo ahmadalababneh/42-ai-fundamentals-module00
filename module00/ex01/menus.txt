@@ -1,0 +1,56 @@
+
+FOOD SPOTTED IN THE FRIDGE
+- Dairy products: Skyr yogurt, regular yogurt, milk, almond milk, cream cheese, St Moret cheese, and other cheese products.
+- Vegetables: Lettuce, mixed leafy greens, shredded carrots, whole carrots, red bell pepper, green bell pepper, and cherry tomatoes.
+- Fruits: Strawberries, grapes, apples, oranges, and pineapple.
+- Protein: Eggs, packaged ham or sliced meat.
+- Other food items: Olives, pickles, mustard, ketchup, mayonnaise, pesto or other spreads, and assorted sauces.
+- Prepared foods: Ready-made salad and mixed vegetable salad.
+
+
+
+
+DINNERS FOR THE NEXT 5 DAYS
+| Day | Dish | People | Fridge items used | Preparation time |
+|-------|------|--------|-------------------|------------------|
+| Day 1 | Vegetable and Cheese Omelette with Fresh Salad | 4 | Eggs, cheese, cherry tomatoes, lettuce, carrots, bell peppers | 20 minutes |
+| Day 2 | Chicken and Vegetable Pasta | 4 | Cherry tomatoes, carrots, bell peppers, cream cheese | 25 minutes |
+| Day 3 | Nut-Free Chicken and Rice with Vegetables | 5 | Carrots, red and green bell peppers, cherry tomatoes | 30 minutes |
+| Day 4 | Ham and Cheese Tortilla Wraps with Fresh Salad | 4 | Ham, cheese, lettuce, carrots, cucumber, cherry tomatoes | 15 minutes |
+| Day 5 | Vegetable Fried Rice with Scrambled Eggs | 4 | Eggs, carrots, bell peppers, cherry tomatoes, leftover vegetables | 25 minutes |
+
+
+
+
+SHOPPING LIST
+
+Aisle: Meat and Poultry
+| Item | Estimated price (€) |
+|------|---------------------|
+| Chicken breast (1.5 kg) | 11.25 |
+
+Aisle: Pasta, Rice and Grains
+| Item | Estimated price (€) |
+|------|---------------------|
+| Pasta (500 g) | 1.20 |
+| Rice (1 kg) | 2.00 |
+| Tortilla wraps (1 pack) | 2.00 |
+
+Aisle: Vegetables and Fresh Produce
+| Item | Estimated price (€) |
+|------|---------------------|
+| Onions (1 kg) | 1.50 |
+| Garlic (1 bulb) | 0.60 |
+
+Aisle: Dairy Products
+| Item | Estimated price (€) |
+|------|---------------------|
+| Grated cheese (200 g) | 2.50 |
+
+Aisle: Pantry and Cooking Essentials
+| Item | Estimated price (€) |
+|------|---------------------|
+| Cooking oil (1 bottle) | 3.00 |
+| Tomato sauce (1 jar) | 1.50 |
+
+Total: €25.55
